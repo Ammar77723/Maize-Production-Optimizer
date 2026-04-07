@@ -1,0 +1,29 @@
+*SOIL ORGANIC N BALANCE
+
+*DSSAT Cropping System Model Ver. 4.8.5.000 -release  DEC 08, 2025 16:20:38
+
+*RUN   1        : RL CONTROL TREATMENT      MZCER048 UFGA8201    1
+ MODEL          : MZCER048 - Maize
+ EXPERIMENT     : UFGA8201 MZ NIT X IRR, GAINESVILLE 2N*3I
+ DATA PATH      :
+ TREATMENT  1   : RL CONTROL TREATMENT      MZCER048
+  
+
+
+!                                        INITIAL Year/Doy      FINAL Year/Doy
+!                                                1982/056            1982/185
+!SOIL N BALANCE                                 -----------kg N/ha-----------
+
+!   Soil Humus N                                  8708.00             8667.75
+!   Soil Litter N                                    8.90                5.39
+!   N in Surface Residue                             0.00                0.00
+
+!   Added to / Removed from Soil:
+!   N in Harvest Residues from Previous Crop         0.00
+!   N from Organic Applications                      0.00
+!   N from senesced plant matter                     4.24
+!   N immobilized                                    0.07
+!   N mineralized                                                       48.08
+
+!   Total N balance                               8721.21             8721.21
+!   Balance                                                            -0.001

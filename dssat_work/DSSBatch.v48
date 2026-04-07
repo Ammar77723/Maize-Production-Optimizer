@@ -1,0 +1,11 @@
+$BATCH(MAIZE)
+!
+! Directory    : D:\UNIVERSITY\New folder\7th semester\RL\Project (2)\Project\dssat_work
+! Command Line : MZCER048 B DSSBatch.v48
+! Crop         : Maize
+! Model        : MZCER048
+! FileX        : UFGA8201.MZX
+! Run          : 1
+!
+@FILEX                                                                                        TRTNO     RP     SQ     OP     CO
+UFGA8201.MZX                                                                                     1      1      0      0      0

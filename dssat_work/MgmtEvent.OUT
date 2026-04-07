@@ -1,0 +1,54 @@
+*MANAGEMENT OPERATIONS EVENT SUMMARY
+
+*DSSAT Cropping System Model Ver. 4.8.5.000 -release  DEC 08, 2025 16:20:38
+!---------------------------------------------------------------------------------------------
+@RUN Date........  DOY    DAS    DAP  CR  Stage         Operation       Quantities
+!---------------------------------------------------------------------------------------------
+   1 FEB 25, 1982  056      1      0  MZ  14 Start Sim 
+   1 FEB 26, 1982  057      2      0  MZ                Planting       
+   1 FEB 26, 1982  057      2      0  MZ  07 Sowing    
+   1 FEB 27, 1982  058      3      1  MZ  08 Germinate 
+   1 MAR  1, 1982  060      5      3  MZ                Fertilizer         20. kg[N]/ha 
+   1 MAR  1, 1982  060      5      3  MZ                Irrigation        20.0 mm
+   1 MAR  8, 1982  067     12     10  MZ                Fertilizer         30. kg[N]/ha 
+   1 MAR  8, 1982  067     12     10  MZ                Irrigation        15.0 mm
+   1 MAR  9, 1982  068     13     11  MZ  09 Emergence 
+   1 MAR 15, 1982  074     19     17  MZ                Fertilizer         15. kg[N]/ha 
+   1 MAR 22, 1982  081     26     24  MZ                Irrigation        20.0 mm
+   1 MAR 27, 1982  086     31     29  MZ  01 End Juveni
+   1 MAR 29, 1982  088     33     31  MZ                Fertilizer         30. kg[N]/ha 
+   1 MAR 29, 1982  088     33     31  MZ                Irrigation        15.0 mm
+   1 APR  1, 1982  091     36     34  MZ  02 Floral Ini
+   1 APR  5, 1982  095     40     38  MZ                Fertilizer         20. kg[N]/ha 
+   1 APR  5, 1982  095     40     38  MZ                Irrigation        10.0 mm
+   1 APR 12, 1982  102     47     45  MZ                Fertilizer         30. kg[N]/ha 
+   1 APR 19, 1982  109     54     52  MZ                Fertilizer         20. kg[N]/ha 
+   1 APR 19, 1982  109     54     52  MZ                Irrigation        10.0 mm
+   1 APR 26, 1982  116     61     59  MZ                Fertilizer         10. kg[N]/ha 
+   1 APR 26, 1982  116     61     59  MZ                Irrigation        15.0 mm
+   1 MAY  3, 1982  123     68     66  MZ                Fertilizer         30. kg[N]/ha 
+   1 MAY  3, 1982  123     68     66  MZ                Irrigation        15.0 mm
+   1 MAY 10, 1982  130     75     73  MZ                Fertilizer         30. kg[N]/ha 
+   1 MAY 10, 1982  130     75     73  MZ                Irrigation        15.0 mm
+   1 MAY 13, 1982  133     78     76  MZ  03 75% Silkin
+   1 MAY 17, 1982  137     82     80  MZ                Fertilizer         25. kg[N]/ha 
+   1 MAY 17, 1982  137     82     80  MZ                Irrigation        10.0 mm
+   1 MAY 24, 1982  144     89     87  MZ  04 Beg Gr Fil
+   1 MAY 24, 1982  144     89     87  MZ                Fertilizer         15. kg[N]/ha 
+   1 MAY 24, 1982  144     89     87  MZ                Irrigation        15.0 mm
+   1 MAY 31, 1982  151     96     94  MZ                Fertilizer         30. kg[N]/ha 
+   1 MAY 31, 1982  151     96     94  MZ                Irrigation        15.0 mm
+   1 JUN  7, 1982  158    103    101  MZ                Fertilizer         30. kg[N]/ha 
+   1 JUN  7, 1982  158    103    101  MZ                Irrigation        15.0 mm
+   1 JUN 14, 1982  165    110    108  MZ                Fertilizer         30. kg[N]/ha 
+   1 JUN 14, 1982  165    110    108  MZ                Irrigation        15.0 mm
+   1 JUN 21, 1982  172    117    115  MZ                Fertilizer         30. kg[N]/ha 
+   1 JUN 21, 1982  172    117    115  MZ                Irrigation        15.0 mm
+   1 JUN 28, 1982  179    124    122  MZ                Fertilizer         30. kg[N]/ha 
+   1 JUN 28, 1982  179    124    122  MZ                Irrigation        10.0 mm
+   1 JUL  2, 1982  183    128    126  MZ  05 End Gr Fil
+   1 JUL  4, 1982  185    130    128  MZ  16 Harvest   
+   1 JUL  4, 1982  185    130    128  MZ                End simulation 
+                                             100.0 % yield harvested     4248. kg/ha
+                                               0.0 % by-product harv        0. kg/ha
+ 

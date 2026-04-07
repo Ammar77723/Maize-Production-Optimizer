@@ -1,0 +1,130 @@
+*EXP.DETAILS: UFGA8201MZ NIT X IRR, GAINESVILLE 2N*3I                                
+
+*FILES
+@N  EXP.DATA    AFILE        ADIR
+  1 EXP         UFGA8201.MZA                                                                                 
+@N  SPECIES     SPFILE       SPDIR
+  1 SPE         MZCER048.SPE                                                                                 
+@N  ECOTYPE     EFILE        EDIR
+  1 ECO         MZCER048.ECO                                                                                 
+@N  CULTIVAR    CFILE        CDIR
+  1 CUL         MZCER048.CUL                                                                                 
+@N  SOIL        SFILE        SDIR
+  1 SOIL        SOIL.SOL                                                                                     
+@N  WEATHER     WFILE        WDIR
+  1 WEATH       UFGA8201.WTH                                                                                 
+
+*SIMULATION CONTROL
+@N  GENERAL     NYERS NREPS START   SDATE RSEED SNAME.................... MODEL...
+  1 GE              1     1     S 1982056  2150 N X IRRIGATION, GAINESVI  MZCER048
+@N  OPTIONS     WATER NITRO SYMBI PHOSP POTAS DISES  CHEM  TILL   CO2
+  1 OP              Y     Y     N     N     N     N     N     Y     M
+@N  METHODS     WTHER INCON LIGHT EVAPO INFIL PHOTO HYDRO NSWIT SOMDY MESEV MESOL METMP MEGHG
+  1 ME              M     M     E     R     S     R     R     1     G     R     2     D     0
+@N  MANAGEMENT  PLANT IRRIG FERTI RESID HARVS
+  1 MA              R     R     R     N     M
+@N  OUTPUTS     FNAME OVVEW SUMRY FROPT GROUT CAOUT WAOUT NIOUT MIOUT DIOUT  LONG CHOUT OPOUT
+  1 OU              N     Y     Y     1     Y     N     Y     Y     N     N     Y     N     Y
+
+!AUTOMATIC MANAGEM
+@N  PLANTING      PFRST   PLAST PH2OL PH2OU PH2OD PSTMX PSTMN
+  1 PL              -99     -99   40.  100.   30.   40.   10.
+@N  IRRIGATION  IMDEP ITHRL ITHRU IROFF IMETH IRAMT IREFF
+  1 IR            30.   50.  100. GS000 IR001  10.0 1.000
+@N  NITROGEN    NMDEP NMTHR NAMNT NCODE NAOFF
+  1 NI            30.   50.   25. FE001 GS000
+@N  RESIDUES    RIPCN RTIME RIDEP
+  1 RE           100.     1   20.
+@N  HARVEST     HFRST   HLAST HPCNP HRCNR
+  1 HA              0     -99  100.    0.
+
+*TREATMENTS
+@N   R O C TNAME....................  CU  FL  SA  IC  MP  MI  MF  MR  MC  MT  ME  MH  SM
+  1  1 0 0 RL CONTROL TREATMENT        1   1   0   1   1   1   1   0   0   0   0   0   1
+
+*CULTIVARS
+@C  CR INGENO CNAME
+  1 MZ IB0035 McCurdy 84aa    
+
+*FIELDS
+@L  ID_FIELD WSTA....  FLSA  FLOB  FLDT  FLDD  FLDS  FLST SLTX   SLDP ID_SOIL    PMALB  PMWD
+  1 UFGA0002 UFGA8201   0.0    0. DR000    0.  100. 00000 -99    180. IBMZ910014-99.00 -99.0
+@L             XCRD            YCRD      ELEV              AREA  SLEN  FLWR  SLAS PRMGT
+  1        29.63800       -82.36890     40.00               1.0  100.   1.0   0.0   -99   -99
+
+*INITIAL CONDITIONS
+@C  PCR     ICDAT  ICRT  ICND  ICRN  ICRE  ICWD ICRES ICREN ICREP ICRIP ICRID
+  1 MZ    1982056   100     0  1.00  1.00 -99.0  1000  0.80  0.00  100.   15.
+@C   ICBL  SH2O  SNH4  SNO3
+  1    5. 0.086   0.5   0.1
+  1   15. 0.086   0.5   0.1
+  1   30. 0.086   0.5   0.1
+  1   45. 0.086   0.5   0.1
+  1   60. 0.086   0.5   0.1
+  1   90. 0.076   0.6   0.1
+  1  120. 0.076   0.5   0.1
+  1  150. 0.130   0.5   0.1
+  1  180. 0.258   0.5   0.1
+
+*PLANTING DETAILS
+@P    PDATE   EDATE  PPOP  PPOE  PLME  PLDS  PLRS  PLRD  PLDP  PLWT  PAGE  PENV  PLPH  SPRL
+  1 1982057     -99   7.2   7.2     S     R   61.    0.   7.0  -99.  -99. -99.0 -99.0   0.0
+
+*IRRIGATION
+@I   IEFF  IDEP  ITHR  IEPT  IOFF  IAME  IAMT
+  1 0.750   30.   50.  100. GS000 IR001  10.0
+@I    IDATE  IROP IRVAL
+  1 1982060 IR001  20.0
+  1 1982067 IR001  15.0
+  1 1982081 IR001  20.0
+  1 1982088 IR001  15.0
+  1 1982095 IR001  10.0
+  1 1982109 IR001  10.0
+  1 1982116 IR001  15.0
+  1 1982123 IR001  15.0
+  1 1982130 IR001  15.0
+  1 1982137 IR001  10.0
+  1 1982144 IR001  15.0
+  1 1982151 IR001  15.0
+  1 1982158 IR001  15.0
+  1 1982165 IR001  15.0
+  1 1982172 IR001  15.0
+  1 1982179 IR001  10.0
+  1 1982186 IR001   5.0
+
+*FERTILIZERS
+@F    FDATE  FMCD  FACD  FDEP  FAMN  FAMP  FAMK  FAMC  FAMO  FOCD
+  1 1982060 FE001 AP001   10.   20.    0.    0.    0.    0.   -99
+  1 1982067 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982074 FE001 AP001   10.   15.    0.    0.    0.    0.   -99
+  1 1982088 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982095 FE001 AP001   10.   20.    0.    0.    0.    0.   -99
+  1 1982102 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982109 FE001 AP001   10.   20.    0.    0.    0.    0.   -99
+  1 1982116 FE001 AP001   10.   10.    0.    0.    0.    0.   -99
+  1 1982123 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982130 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982137 FE001 AP001   10.   25.    0.    0.    0.    0.   -99
+  1 1982144 FE001 AP001   10.   15.    0.    0.    0.    0.   -99
+  1 1982151 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982158 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982165 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982172 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982179 FE001 AP001   10.   30.    0.    0.    0.    0.   -99
+  1 1982186 FE001 AP001   10.   25.    0.    0.    0.    0.   -99
+  1 1982193 FE001 AP001   10.   15.    0.    0.    0.    0.   -99
+
+*RESIDUES
+@R    RDATE  RCOD  RAMT  RESN  RESP  RESK  RINP  RDEP  RMET
+
+*CHEMICALS
+@C    CDATE CHCOD CHAMT  CHME CHDEP   CHT
+
+*TILLAGE
+@T    TDATE TIMPL  TDEP
+
+*ENVIRONMENT
+@E    ODATE  EDAY  ERAD  EMAX  EMIN ERAIN  ECO2  EDEW EWIND
+
+*HARVEST
+@H    HDATE  HSTG  HCOM HSIZE   HPC  HBPC

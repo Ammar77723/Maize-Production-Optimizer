@@ -1,0 +1,34 @@
+*WATER BALANCE OUTPUT FILE
+
+*DSSAT Cropping System Model Ver. 4.8.5.000 -release  DEC 08, 2025 16:20:38
+
+*RUN   1        : RL CONTROL TREATMENT      MZCER048 UFGA8201    1
+ MODEL          : MZCER048 - Maize
+ EXPERIMENT     : UFGA8201 MZ NIT X IRR, GAINESVILLE 2N*3I
+ DATA PATH      :
+ TREATMENT  1   : RL CONTROL TREATMENT      MZCER048
+  
+
+!     WATER BALANCE PARAMETERS
+!     ========================                 --mm--
+
+!     Soil H20 (start) on Year/day 1982/056    213.60
+!     Soil H20 (final) on Year/day 1982/185    200.92
+!     Effective Irrigation                     172.50
+!     Precipitation                            660.70
+!     Water added with new mulch                 0.00
+!     Net lateral flow                           0.00
+!     Drainage                                 392.24
+!     Tiledrain flow                             0.00
+!     Runoff                                    35.91
+!     Mulch evaporation                          0.00
+!     Soil Evaporation                          97.23
+!     Transpiration                            320.49
+!     Total evapotranspiration                 417.72
+!     Total potential evapotranspiration       567.24
+
+!     Initial mulch water content                0.00
+!     Final mulch water content                  0.00
+
+!     Final Balance                             0.003
+
